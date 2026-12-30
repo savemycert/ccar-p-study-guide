@@ -6,6 +6,7 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 
 ## Contents
 
+- [What is free and what is paid for CCAR-P](#what-is-free-and-what-is-paid-for-ccar-p)
 - [Exam at a glance](#exam-at-a-glance)
 - [Exam domains](#exam-domains)
 - [Syllabus checklist](#syllabus-checklist)
@@ -19,6 +20,15 @@ Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_med
 - [How to study for CCAR-P](#how-to-study-for-ccar-p)
 - [Sample questions](sample-questions.md)
 - [Free resources](#free-resources)
+
+## What is free and what is paid for CCAR-P
+
+- **In this repo:** 20 original [sample questions](sample-questions.md), with every option explained.
+- **On SaveMyCert, no account:** [25 sample questions](https://www.savemycert.com/practice/claude-certified-architect-professional/sample-questions/?utm_source=github&utm_medium=readme&utm_campaign=ccar-p-study-guide) with every option explained, plus 2 more practice questions a day.
+- **Free account:** every lesson, 5 practice questions a day and one 10-question timed mock.
+- **Pro, $39 once:** unlimited practice and full-length mocks. You pay once for this exam. It is not a subscription.
+
+These questions follow the CCAR-P [exam guide, version 1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf), in effect since December 7, 2026. None are copied from the real exam.
 
 ## Exam at a glance
 
